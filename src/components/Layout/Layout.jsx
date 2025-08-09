@@ -9,7 +9,7 @@ const Layout = () => {
       <main style={{ padding: "1rem" }}>
         <Outlet />
       </main>
-      <Footer></Footer>t
+      <Footer></Footer>
     </div>
   );
 };
